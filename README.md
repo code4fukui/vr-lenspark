@@ -1,30 +1,25 @@
 # vr-lenspark
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-VR-lenspark is a Three.js-based WebXR application that showcases various food items at LensPark, a virtual reality cafe.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-The demo can be accessed at [https://code4fukui.github.io/vr-lenspark/](https://code4fukui.github.io/vr-lenspark/), which supports both Quest and Vision Pro headsets.
+**Live demo**: https://code4fukui.github.io/vr-lenspark/
 
 ## Features
-- Displays 3D models of a waffle and a hot sandwich in a virtual environment
-- Adds text labels to each item
-- Supports WebXR for immersive virtual reality experiences
-- Uses Three.js and related libraries for rendering and interaction
 
-## Requirements
-- A WebXR-enabled browser (e.g., Chrome or Edge) or a VR headset like Oculus Quest or Vision Pro
+- 3d visualization
 
-## Usage
-To run the application locally:
+## Technology Stack
 
-1. Clone the repository: `git clone https://github.com/code4fukui/vr-lenspark.git`
-2. Navigate to the project directory: `cd vr-lenspark`
-3. Serve the files using a local web server (e.g., `python -m http.server 8000`)
-4. Open the application in your browser at `http://localhost:8000`
 
-## Data / API
-The application uses 3D models of the food items, which are loaded from the local `lenspark-waffle.glb` and `lenspark-hotsand.glb` files.
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-lenspark/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
